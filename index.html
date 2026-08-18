@@ -1,7 +1,19 @@
-<!-- GEO-NAVI SCHABLONE -->
-
-<suite>[late]</suite>
+<suite>LATE</suite>
 
 <slide>dimension.flow()</slide>
 
-<div class="puzzle" data-piece="[late]"></div>
+<div class="puzzle" data-piece="LATE"></div>
+
+<script>
+// LATE: Zeit-Tool / Delay / Latenz
+const LATE = {
+  wait(ms) {
+    return new Promise(resolve => setTimeout(resolve, ms));
+  },
+  log(msg) {
+    console.log("[LATE] " + msg);
+  }
+};
+
+LATE.log("Tool aktiv");
+</script>
